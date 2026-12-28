@@ -17,7 +17,8 @@ The generator deliberately injects data-quality issues (missing values, duplicat
 
 ```
 ├── Python/
-│   └── generate_banking_data.py   # Synthetic data generator
+│   ├── generate_banking_data.py   # Synthetic data generator
+│   └── requirements.txt           # Python dependencies
 ├── Excel/
 │   ├── Raw/                       # Generated raw workbook
 │   └── Processed/                 # Cleaned / final workbooks
@@ -29,7 +30,7 @@ The generator deliberately injects data-quality issues (missing values, duplicat
 
 ```bash
 cd Python
-pip install pandas numpy faker openpyxl
+pip install -r requirements.txt
 python generate_banking_data.py
 ```
 
