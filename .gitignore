@@ -2,3 +2,25 @@ venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Environment / secrets - never commit a real .env
+.env
+
+# Excel lock files created while a workbook is open
+~$*.xlsx
+~$*.xls
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+
+
+
+
+
+
+
+
+
