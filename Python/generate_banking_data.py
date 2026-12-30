@@ -17,7 +17,7 @@ NUM_LOANS = 700
 NUM_REPAYMENTS = 3000
 NUM_BRANCHES = 20
 
-OUTPUT_FILE = r"../Excel/Banking_Risk_Analysis_Raw.xlsx"
+OUTPUT_FILE = r"../Excel/Raw/Banking_Risk_Analysis_Raw.xlsx"
 
 cities = [
     "Hyderabad",
