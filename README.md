@@ -34,7 +34,7 @@ pip install -r requirements.txt
 python generate_banking_data.py
 ```
 
-The script writes an Excel workbook with `Customer_Details`, `Loan_Applications`, `Repayment_History`, `Branch_Details`, `Validation_Report` and `Data_Quality_Issues` sheets (output path is set by `OUTPUT_FILE` at the top of the script).
+The script writes an Excel workbook with `Customer_Details`, `Loan_Applications`, `Repayment_History`, `Branch_Details`, `Validation_Report` and `Data_Quality_Issues` sheets to `Excel/Raw/Banking_Risk_Analysis_Raw.xlsx` (`OUTPUT_FILE` = `../Excel/Raw/Banking_Risk_Analysis_Raw.xlsx`, relative to the `Python/` folder).
 
 ## Analysis
 
