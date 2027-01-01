@@ -5,6 +5,9 @@ from faker import Faker
 from datetime import timedelta
 
 fake = Faker("en_IN")
+# Seed Faker as well as random/NumPy so names and dates are
+# reproducible across runs, as the README states (fixed seed 42).
+fake.seed_instance(42)
 random.seed(42)
 np.random.seed(42)
 
