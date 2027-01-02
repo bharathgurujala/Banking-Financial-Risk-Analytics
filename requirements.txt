@@ -1,0 +1,5 @@
+# Dependencies for Python/generate_banking_data.py
+# openpyxl is the engine pandas uses to write the .xlsx workbook.
+Faker
+openpyxl
+pandas
