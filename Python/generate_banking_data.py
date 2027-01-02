@@ -3,6 +3,7 @@ import numpy as np
 import random
 from faker import Faker
 from datetime import timedelta
+from pathlib import Path
 
 fake = Faker("en_IN")
 # Seed Faker as well as random/NumPy so names and dates are
@@ -20,7 +21,7 @@ NUM_LOANS = 700
 NUM_REPAYMENTS = 3000
 NUM_BRANCHES = 20
 
-OUTPUT_FILE = r"../Excel/Raw/Banking_Risk_Analysis_Raw.xlsx"
+OUTPUT_FILE = Path(__file__).resolve().parents[1] / "Excel/Raw/Banking_Risk_Analysis_Raw.xlsx"
 
 cities = [
     "Hyderabad",
